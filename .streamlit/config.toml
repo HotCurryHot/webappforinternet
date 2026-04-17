@@ -1,0 +1,5 @@
+[theme]
+backgroundColor = "#BBFCF9"         # Main app background
+secondaryBackgroundColor = "#8FF9F6" # Sidebar and widget background
+textColor = "#000047"               # App text color
+primaryColor = "#F63366"

@@ -12,9 +12,9 @@ def add_todo():
 
 todos = functions.get_todos()
 
-st.title("My Todo App")
+st.title("Todo App")
 st.subheader("Whatsup guys.")
-st.write("TODOOOOOOOOOOss")
+st.write("Here is a nice todo app for you")
 
 for index, todo in enumerate(todos):
     checkbox = st.checkbox(todo, key=todo)
